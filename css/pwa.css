@@ -1,0 +1,14 @@
+/* Login-only install card, independent of the inventory design. */
+.satPwaInstall{margin-top:12px;padding-top:15px;border-top:1px solid var(--line)}
+.satPwaInstallButton{box-sizing:border-box;display:flex;align-items:center;gap:12px;width:100%;padding:11px 13px;border:1px solid rgba(255,153,0,.52);border-radius:13px;background:rgba(255,153,0,.07);color:var(--ink);font:inherit;text-align:right;cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
+.satPwaInstallButton:hover{background:rgba(255,153,0,.14);border-color:#ff9900;transform:translateY(-1px)}
+.satPwaInstallButton:focus-visible{outline:2px solid #ff9900;outline-offset:3px}
+.satPwaInstallButton:disabled{opacity:.65;cursor:wait;transform:none}
+.satPwaInstallButton img{width:42px;height:42px;flex:0 0 42px;border-radius:10px;object-fit:cover}
+.satPwaInstallButton span{display:grid;gap:3px;flex:1;min-width:0}
+.satPwaInstallButton strong{font-size:13px;font-weight:800}
+.satPwaInstallButton small{font-size:10px;line-height:1.6;color:var(--ink-soft)}
+.satPwaInstallButton svg{flex-shrink:0;color:#ff9900}
+.satPwaInstallHelp{margin:10px 0 0;padding:10px 12px;border-radius:9px;background:var(--surface-2);color:var(--ink);font-size:12px;line-height:1.9}
+.satPwaInstallHelp[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){.satPwaInstallButton{transition:none}}
